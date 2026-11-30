@@ -1,79 +1,150 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Explore - IFSP Câmpus Birigui</title>
-
-    <link rel="shortcut icon" href="img/logoificone.png" type="image/png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore - IFSP Câmpus Birigui</title>
+  <link rel="shortcut icon" href="img/logoificone.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="stylesexpl.css">
 </head>
-<body>
-    <header>
-        <nav>
-            <a href="index.html">INÍCIO</a>
-            <a href="equipamentos.html">EQUIPAMENTOS</a>
-            <a href="index.html"><img src="img/logo-cabecalho-referencia.png" alt="Logomarca do laboratório Lab IfMaker"></a>
-            <a href="explore.html">EXPLORE</a>
-            <a href="agendamento.html">AGENDAR | RESERVAR</a>
-        </nav>
-    </header>
+<body class="explore-page">
 
-    <session>
-        <div>
-            <h1>AQUI, VOCÊ TRANSFORMA SUAS IDEIAS EM <span>REALIDADE.</span></h1>
-        </div>
-        <div>
-            <img src="img/busto-normal.png" alt="Imagem de busto humano para representar a aba explore">
-        </div>
-    </session>
+  <!-- HEADER & BANNER HERO -->
+  <header class="explore-header-wrapper">
+    <nav class="navbar container">
+      <ul class="nav-links">
+        <li><a href="index.html">INÍCIO</a></li>
+        <li><a href="equipamentos.html">EQUIPAMENTOS</a></li>
+      </ul>
 
-    <session>
-        <h2>PROJETOS EM DESENVOLVIMENTO</h2>
+      <a href="index.html" class="logo">
+        <img src="img/logo-cabecalho-referencia.png" alt="Logomarca do laboratório Lab IFMAKER" class="logo-header-img-png">
+      </a>
 
-        <div>
-            <div>
-                <img src="img/pasta-verde.png" alt="Projeto de pasta verde para representar a aba explore">
-                <p>GESTÃO ESTÁGIO</p>
-                <a href="https://sites.google.com/view/labifmaker-bri/projetos#h.wmce31bpwft7">VER MAIS</a>
-            </div>
-            <div>
-                <img src="img/pessoas-verde.png" alt="Projeto de pessoas verdes para representar a aba explore">
-                <p>GESTÃO IFMAKER</p>
-                <a href="https://sites.google.com/view/labifmaker-bri/projetos#h.wmce31bpwft7">VER MAIS</a>
-            </div>
-        </div>
-    </session>
+      <ul class="nav-links">
+        <li><a href="explore.html" class="active">EXPLORE</a></li>
+        <li><a href="agendamento.html" class="btn-primary">AGENDAR | RESERVAR</a></li>
+      </ul>
+    </nav>
 
-    <session>
-        <div>
-            <h2><span>ONDE</span> FICA O LABORATÓRIO?</h2>
-
-            <p>IFSP Câmpus Birigui · Rua Pedro Cavalo, 709 · Residencial Portal da Pérola II, Birigui–SP.</p>
-        </div>
-        <div>
-            <img src="img/fachada-ifsp-bri.png" alt="Fachada do IFSP Câmpus Birigui">
-        </div>
-    </session>
-
-    <footer>
-        <div>
-            <img src="img/logo-completa-branca.png" alt="Logo do labIFMaker branca">
-        </div>
-        <div>
-            <a href="https://www.instagram.com/bri.ifmaker?cnvx=Mm1rbmpwdGdlOHlt">Instagram</a>
-            <a href="https://youtube.com/@ifspbirigui_oficial?si=RPS4VfNi-ewZFpLQ">Youtube</a>
-            <a href="https://www.facebook.com/share/18tACZbiPh/">Facebook</a>
+    <div class="container">
+      <div class="explore-hero-banner">
+        <div class="explore-hero-text">
+          <h1>
+            AQUI, VOCÊ<br>
+            TRANSFORMA<br>
+            SUAS IDEIAS EM<br>
+            <span class="highlight-green">REALIDADE.</span>
+          </h1>
         </div>
 
-        <div>
-        <h2>AGENDE UMA VISITA OU RESERVE O LABORATÓRIO</h2>
-
-        <a href="agendamento.html">AGENDAR | RESERVAR</a>
+        <div class="explore-hero-visual">
+          <img src="img/busto-normal.png" alt="Imagem de busto humano para representar a aba explore">
         </div>
+      </div>
+    </div>
+  </header>
 
-        <div>
-        <p>Rua Pedro Cavalo 709, Residencial Portal da Pérola II, Birigui-SP, CEP 16.201-407</p>
+  <!-- SEÇÃO 2: PROJETOS EM DESENVOLVIMENTO (Centralizado) -->
+  <section class="projects-section">
+    <div class="container">
+      <h2 class="projects-title">PROJETOS EM DESENVOLVIMENTO</h2>
+
+      <div class="projects-grid">
+        <!-- Card 1 -->
+        <article class="project-card">
+          <div class="project-icon-box">
+            <img src="img/pasta-verde.png" alt="Projeto de pasta verde para representar a aba explore">
+          </div>
+          <h3>GESTÃO ESTÁGIO</h3>
+          <a 
+            href="https://sites.google.com/view/labifmaker-bri/projetos#h.wmce31bpwft7" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="btn-project"
+          >
+            VER MAIS
+          </a>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="project-card">
+          <div class="project-icon-box">
+            <img src="img/pessoas-verde.png" alt="Projeto de pessoas verdes para representar a aba explore">
+          </div>
+          <h3>GESTÃO IFMAKER</h3>
+          <a 
+            href="https://sites.google.com/view/labifmaker-bri/projetos#h.wmce31bpwft7" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="btn-project"
+          >
+            VER MAIS
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 3: ONDE FICA O LABORATÓRIO? (Foto da Fachada + Botão Google Maps) -->
+  <section class="location-section">
+    <div class="container location-grid">
+      <div class="location-info">
+        <h2>
+          <span class="highlight-green">ONDE</span> FICA O<br>
+          LABORATÓRIO?
+        </h2>
+        <p>IFSP Câmpus Birigui · Rua Pedro Cavalo, 709 · Residencial Portal da Pérola II, Birigui–SP.</p>
+
+        <a 
+          href="https://www.google.com/maps/search/?api=1&query=IFSP+Campus+Birigui+Rua+Pedro+Cavalo+709" 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          class="btn-outline location-map-btn"
+        >
+          ABRIR NO GOOGLE MAPS
+        </a>
+      </div>
+
+      <div class="location-visual">
+        <img src="img/fachada-ifsp-bri.png" alt="Fachada do IFSP Câmpus Birigui">
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER COMPACTO -->
+  <footer class="footer-section footer-explore">
+    <div class="container">
+      <div class="footer-top">
+        <img src="img/logo-completa-branca.png" alt="Logo do labIFMaker branca" class="footer-logo-img">
+        
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/bri.ifmaker?cnvx=Mm1rbmpwdGdlOHlt" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <img src="img/Instagram - Logo.png" alt="Instagram">
+          </a>
+          <a href="https://youtube.com/@ifspbirigui_oficial?si=RPS4VfNi-ewZFpLQ" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <img src="img/youtube - logo.png" alt="YouTube">
+          </a>
+          <a href="https://www.facebook.com/share/18tACZbiPh/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <img src="img/Facebook - logo.png" alt="Facebook">
+          </a>
         </div>
+      </div>
+
+      <div class="footer-explore-info">
+        <p>(18) 12345-6789</p>
+        <p>Laboratório de fabricação e prototipagem</p>
+      </div>
+
+      <div class="footer-bottom">
+        <span>IFMAKER: Direitos Reservados</span>
+      </div>
+    </div>
   </footer>
+
 </body>
 </html>

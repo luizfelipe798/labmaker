@@ -1,0 +1,449 @@
+/* =========================================
+   ESTILOS EXCLUSIVOS: EQUIPAMENTOS (equipamentos.html)
+   Depende das variáveis e classes base de style.css
+   ========================================= */
+
+.equip-header-wrapper {
+  background-color: #efefef;
+  padding-bottom: 44px;
+}
+
+/* Banner Verde Arredondado */
+.equip-hero-banner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  border-radius: 28px;
+  overflow: hidden;
+  margin-top: 12px;
+  padding: 56px 56px 48px;
+  background: radial-gradient(circle at 75% 40%, #0b5d3b 0%, #063b26 55%, #04281a 100%);
+  color: var(--text-light);
+  min-height: 490px;
+}
+
+.equip-hero-text {
+  position: relative;
+  z-index: 2;
+}
+
+.equip-hero-text h1 {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4.4vw, 56px);
+  font-weight: 400;
+  line-height: 1.06;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.equip-hero-text p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #e6f2ec;
+  max-width: 450px;
+  margin-bottom: 52px;
+}
+
+.equip-scroll-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--text-light);
+  font-size: 12px;
+  line-height: 1.35;
+  opacity: 0.9;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.equip-scroll-link:hover {
+  opacity: 1;
+  transform: translateY(3px);
+}
+
+.equip-down-arrow {
+  font-size: 22px;
+  font-weight: 300;
+}
+
+.equip-hero-visual {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  margin-bottom: -48px;
+  margin-right: -36px;
+}
+
+.equip-hero-visual img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Carrossel: Explore Nossos Recursos */
+.resources-section {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  padding: 72px 0 48px;
+}
+
+.resources-title {
+  font-family: var(--font-display);
+  font-size: clamp(24px, 3.4vw, 40px);
+  font-weight: 400;
+  text-transform: uppercase;
+  margin-bottom: 36px;
+}
+
+.resources-carousel-wrapper {
+  position: relative;
+}
+
+.resources-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc(25% - 18px);
+  gap: 24px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  padding: 6px 2px;
+}
+
+.resources-track::-webkit-scrollbar {
+  display: none;
+}
+
+.resource-card {
+  background-color: #262c2d;
+  border: 1.5px solid transparent;
+  border-radius: 12px;
+  padding: 28px 22px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.resource-card:hover {
+  transform: translateY(-4px);
+  background-color: #2e3536;
+}
+
+.resource-card.active-card {
+  border-color: var(--brand-green);
+  background-color: #2c3533;
+}
+
+.resource-img-box {
+  height: 155px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.resource-img-box img {
+  max-height: 145px;
+  width: auto;
+  object-fit: contain;
+}
+
+.resource-card h3 {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  color: #f0f0f0;
+  margin-bottom: 16px;
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-resource {
+  display: block;
+  width: 100%;
+  padding: 10px 14px;
+  background-color: #050808;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  color: var(--text-light);
+  font-family: var(--font-body);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-resource:hover,
+.resource-card.active-card .btn-resource {
+  background-color: var(--brand-green);
+  border-color: var(--brand-green);
+  color: var(--text-light);
+}
+
+.carousel-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background-color: #111617;
+  color: var(--text-light);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+  transition: background-color 0.2s ease;
+}
+
+.carousel-nav-btn:hover {
+  background-color: var(--brand-green);
+}
+
+.carousel-prev-btn {
+  left: -18px;
+}
+
+.carousel-next-btn {
+  right: -18px;
+}
+
+/* Painel Dinâmico do Equipamento Selecionado */
+.machine-detail-section {
+  position: relative;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  padding: 72px 0 96px;
+  overflow: hidden;
+  scroll-margin-top: 24px;
+}
+
+.machine-single-view::before {
+  content: "";
+  position: absolute;
+  right: -8%;
+  top: 6%;
+  width: 48%;
+  height: 88%;
+  background: radial-gradient(circle at 60% 50%, #0d5a38 0%, #063822 70%, transparent 100%);
+  clip-path: polygon(28% 0%, 100% 0%, 100% 100%, 0% 82%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.machine-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 56px;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.machine-grid.fade-updating {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+.machine-info h2 {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 400;
+  line-height: 1.08;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.machine-info h2 .highlight-green {
+  margin-top: 0;
+  margin-bottom: 4px;
+  padding: 2px 12px 4px;
+}
+
+.machine-desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #e4e4e4;
+  margin-bottom: 32px;
+}
+
+.machine-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.machine-visual img {
+  width: 100%;
+  max-width: 480px;
+  max-height: 390px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Responsividade Equipamentos */
+@media (max-width: 1024px) {
+  .resources-track {
+    grid-auto-columns: calc(33.333% - 16px);
+  }
+
+  .machine-grid {
+    gap: 32px;
+  }
+}
+
+@media (max-width: 860px) {
+  .equip-header-wrapper {
+    padding-bottom: 28px;
+  }
+
+  .equip-hero-banner {
+    grid-template-columns: 1fr;
+    padding: 40px 32px 36px;
+    min-height: auto;
+    border-radius: 22px;
+  }
+
+  .equip-hero-text h1 {
+    font-size: clamp(28px, 6.5vw, 44px);
+  }
+
+  .equip-hero-text p {
+    margin-bottom: 28px;
+    max-width: 100%;
+  }
+
+  .equip-hero-visual {
+    display: none;
+  }
+
+  .resources-section {
+    padding: 48px 0 32px;
+  }
+
+  .resources-track {
+    grid-auto-columns: calc(50% - 10px);
+    gap: 20px;
+  }
+
+  .carousel-prev-btn {
+    left: -10px;
+  }
+
+  .carousel-next-btn {
+    right: -10px;
+  }
+
+  .machine-detail-section {
+    padding: 48px 0 64px;
+  }
+
+  .machine-single-view::before {
+    width: 100%;
+    height: 45%;
+    top: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    clip-path: polygon(0% 25%, 100% 0%, 100% 100%, 0% 100%);
+  }
+
+  .machine-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .machine-visual img {
+    max-width: 320px;
+    max-height: 280px;
+  }
+}
+
+@media (max-width: 540px) {
+  .equip-hero-banner {
+    padding: 28px 20px 26px;
+    border-radius: 18px;
+  }
+
+  .equip-hero-text h1 {
+    font-size: clamp(21px, 6.8vw, 30px);
+    line-height: 1.12;
+    margin-bottom: 14px;
+    overflow-wrap: break-word;
+  }
+
+  .equip-hero-text p {
+    font-size: 13.5px;
+    line-height: 1.55;
+    margin-bottom: 22px;
+  }
+
+  .resources-title {
+    font-size: clamp(20px, 6.2vw, 26px);
+    margin-bottom: 24px;
+  }
+
+  .resources-track {
+    grid-auto-columns: 100%;
+    gap: 16px;
+  }
+
+  .carousel-prev-btn {
+    left: 6px;
+  }
+
+  .carousel-next-btn {
+    right: 6px;
+  }
+
+  .machine-info h2 {
+    font-size: clamp(21px, 6.5vw, 28px);
+    line-height: 1.15;
+    overflow-wrap: break-word;
+  }
+
+  .machine-desc {
+    font-size: 13.5px;
+  }
+
+  .machine-info .btn-outline {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 375px) {
+  .equip-hero-banner {
+    padding: 24px 16px 22px;
+  }
+
+  .equip-hero-text h1 {
+    font-size: 19.5px;
+    letter-spacing: -0.02em;
+  }
+
+  .equip-hero-text p {
+    font-size: 12.5px;
+  }
+
+  .machine-info h2 {
+    font-size: 19.5px;
+  }
+}

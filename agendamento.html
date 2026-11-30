@@ -1,126 +1,199 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agendamento - Lab IFMaker IFSP Campus Birigui</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendamento - Lab IFMaker IFSP Campus Birigui</title>
+  <link rel="shortcut icon" href="img/logoificone.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="stylesagen.css">
 </head>
-<body>
-    <header>
-        <nav>
-            <a href="index.html">INÍCIO</a>
-            <a href="equipamentos.html">EQUIPAMENTOS</a>
-            <a href="index.html"><img src="img/logo-cabecalho-referencia.png" alt="Logomarca do laboratório Lab IfMaker"></a>
-            <a href="explore.html">EXPLORE</a>
-            <a href="agendamento.html">AGENDAR | RESERVAR</a>
-        </nav>
+<body class="agendamento-page">
+
+  <!-- HEADER & BANNER HERO -->
+  <header class="agen-header-wrapper">
+    <nav class="navbar container">
+      <ul class="nav-links">
+        <li><a href="index.html">INÍCIO</a></li>
+        <li><a href="equipamentos.html">EQUIPAMENTOS</a></li>
+      </ul>
+
+      <a href="index.html" class="logo">
+        <img src="img/logo-cabecalho-referencia.png" alt="Logomarca do laboratório Lab IFMAKER" class="logo-header-img-png">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="explore.html">EXPLORE</a></li>
+        <li><a href="agendamento.html" class="btn-primary active">AGENDAR | RESERVAR</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <div class="agen-hero-banner">
+        <div class="agen-hero-text">
+          <h1>
+            <span class="highlight-green">AGENDAMENTO</span>
+          </h1>
+
+          <h2>Como reservar o Lab IFMaker</h2>
+
+          <p>Passo a passo para professores consultarem a disponibilidade e agendarem um equipamento ou espaço no Portal do IFSP Birigui.</p>
+
+          <a 
+            href="https://ghelt.maxapex.net/ords/f?p=123:1" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="btn-portal"
+          >
+            Abrir portal Transparência IFSP-BRI ↗
+          </a>
+        </div>
+
+        <div class="agen-hero-visual">
+          <img src="img/encardenadora.png" alt="Caderno com planta e caneta ao lado para representar a aba agendamento">
+        </div>
+      </div>
+    </div>
   </header>
 
-  <session>
-    <div>
-        <h1><span>AGENDA</span>MENTO</h1>
+  <!-- PASSO 1: ACESSE O PORTAL -->
+  <section class="step-section step-dark">
+    <div class="container step-grid">
+      <div class="step-content">
+        <h2><span class="highlight-green">ACESSE</span> O PORTAL</h2>
 
-        <h2>Como reservar o Lab IFMaker</h2>
-
-        <p>Passo a passo para professores consultarem a disponibilidade e agendarem um equipamento ou espaço no Portal do IFSP Birigui.</p>
-
-        <a href="https://ghelt.maxapex.net/ords/f?p=123:1">Portal transparência IFSP-BRI</a>
-    </div>
-    <div>
-        <img src="img/encardenadora.png" alt="Caderno com planta e caneta ao lado para representar a aba agendamento">
-    </div>
-  </session>
-
-  <session>
-    <div>
-        <h2><span>ACESSE</span> O PORTAL</h2>
-
-        <div>
-            <p>01</p>
+        <div class="step-list">
+          <div class="step-item">
+            <span class="step-num">01</span>
             <p>Abra o portal Transparência IFSP-BRI pelo botão acima.</p>
-        </div>
+          </div>
 
-        <div>
-            <p>02</p>
+          <div class="step-item">
+            <span class="step-num">02</span>
             <p>Clique em Entrar, no canto superior direito.</p>
-        </div>
+          </div>
 
-        <div>
-            <p>03</p>
-            <p>Informe seu e-mail e senha no portal e confirme em Entrar.</p>
+          <div class="step-item">
+            <span class="step-num">03</span>
+            <p>Informe seu e-mail e senha no portal e confirme em <strong>Entrar</strong>.</p>
+          </div>
         </div>
-    </div>
-    <div>
+      </div>
+
+      <div class="step-visual step-visual-portrait">
         <img src="img/tela-login-portal-transparencia.png" alt="Tela de login do portal de transparência do IFSP-BRI">
+      </div>
     </div>
-  </session>
+  </section>
 
-  <session>
-    <div>
-        <h2><span>CONFIRA</span> OS HORÁRIOS</h2>
+  <!-- PASSO 2: CONFIRA OS HORÁRIOS -->
+  <section class="step-section step-darker">
+    <div class="container step-grid">
+      <div class="step-content">
+        <h2><span class="highlight-green">CONFIRA</span><br>OS HORÁRIOS</h2>
 
-        <div>
-            <p>04</p>
+        <div class="step-list">
+          <div class="step-item">
+            <span class="step-num">04</span>
             <p>No menu Espaço de Aprendizagem, abra Agenda e selecione Equipamento/Local. Confira a disponibilidade do recurso e do horário que você precisa.</p>
+          </div>
         </div>
-    </div>
-    <div>
+      </div>
+
+      <div class="step-visual step-visual-portrait">
         <img src="img/menu-espaco-de-aprendiz.png" alt="Menu espaço de aprendizagem do portal de transparência do IFSP-BRI">
+      </div>
     </div>
-  </session>
+  </section>
 
-  <session>
-    <div>
-        <h2><span>FAÇA</span> A RESERVA</h2>
+  <!-- PASSO 3: FAÇA A RESERVA -->
+  <section class="step-section step-dark">
+    <div class="container step-grid step-grid-wide-img">
+      <div class="step-content">
+        <h2><span class="highlight-green">FAÇA</span> A RESERVA</h2>
 
-        <div>
-            <p>05</p>
+        <div class="step-list">
+          <div class="step-item">
+            <span class="step-num">05</span>
             <p>Volte a Espaço de Aprendizagem e abra Agendamento.</p>
-        </div>
-        <div>
-            <p>06</p>
+          </div>
+
+          <div class="step-item">
+            <span class="step-num">06</span>
             <p>Na lista de agendamentos, clique em + para criar uma solicitação.</p>
-        </div>
-        <div>
-            <p>07</p>
+          </div>
+
+          <div class="step-item">
+            <span class="step-num">07</span>
             <p>Escolha Equipamento ou Local. Preencha o início e o término, a finalidade, o tipo de atividade e, quando aplicável, o componente curricular. Depois, envie.</p>
+          </div>
         </div>
-    </div>
-    <div>
+      </div>
+
+      <div class="step-visual step-visual-wide">
         <img src="img/tabela-especificada.png" alt="Tabela com informações detalhadas para representar a aba agendamento do portal de transparência do IFSP-BRI">
+      </div>
     </div>
-  </session>
+  </section>
 
-  <session>
-    <div>
-        <h2><span>ONDE</span> FICA O LABORATÓRIO?</h2>
-
+  <!-- SEÇÃO 5: ONDE FICA O LABORATÓRIO? (Igual à página Explore) -->
+  <section class="location-section">
+    <div class="container location-grid">
+      <div class="location-info">
+        <h2>
+          <span class="highlight-green">ONDE</span> FICA O<br>
+          LABORATÓRIO?
+        </h2>
         <p>IFSP Câmpus Birigui · Rua Pedro Cavalo, 709 · Residencial Portal da Pérola II, Birigui–SP.</p>
-    </div>
-    <div>
+
+        <a 
+          href="https://www.google.com/maps/search/?api=1&query=IFSP+Campus+Birigui+Rua+Pedro+Cavalo+709" 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          class="btn-outline location-map-btn"
+        >
+          ABRIR NO GOOGLE MAPS
+        </a>
+      </div>
+
+      <div class="location-visual">
         <img src="img/fachada-ifsp-bri.png" alt="Fachada do IFSP Câmpus Birigui">
+      </div>
     </div>
-  </session>
+  </section>
 
-  <footer>
-    <div>
-        <img src="img/logo-completa-branca.png" alt="Logo do labIFMaker branca">
-    </div>
-    <div>
-        <a href="https://www.instagram.com/bri.ifmaker?cnvx=Mm1rbmpwdGdlOHlt">Instagram</a>
-        <a href="https://youtube.com/@ifspbirigui_oficial?si=RPS4VfNi-ewZFpLQ">Youtube</a>
-        <a href="https://www.facebook.com/share/18tACZbiPh/">Facebook</a>
-    </div>
+  <!-- FOOTER COMPACTO -->
+  <footer class="footer-section footer-agen">
+    <div class="container">
+      <div class="footer-top">
+        <img src="img/logo-completa-branca.png" alt="Logo do labIFMaker branca" class="footer-logo-img">
+        
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/bri.ifmaker?cnvx=Mm1rbmpwdGdlOHlt" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <img src="img/Instagram - Logo.png" alt="Instagram">
+          </a>
+          <a href="https://youtube.com/@ifspbirigui_oficial?si=RPS4VfNi-ewZFpLQ" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <img src="img/youtube - logo.png" alt="YouTube">
+          </a>
+          <a href="https://www.facebook.com/share/18tACZbiPh/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <img src="img/Facebook - logo.png" alt="Facebook">
+          </a>
+        </div>
+      </div>
 
-    <div>
-        <h2>AGENDE UMA VISITA OU RESERVE O LABORATÓRIO</h2>
+      <div class="footer-agen-info">
+        <p>(18) 12345-6789</p>
+        <p>Laboratório de fabricação e prototipagem</p>
+      </div>
 
-        <a href="agendamento.html">AGENDAR | RESERVAR</a>
-    </div>
-
-    <div>
-        <p>Rua Pedro Cavalo 709, Residencial Portal da Pérola II, Birigui-SP, CEP 16.201-407</p>
+      <div class="footer-bottom">
+        <span>IFMAKER: Direitos Reservados</span>
+      </div>
     </div>
   </footer>
+
 </body>
 </html>

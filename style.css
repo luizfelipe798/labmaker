@@ -41,6 +41,12 @@ img {
   display: block;
 }
 
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--brand-green);
+  outline-offset: 3px;
+}
+
 .container {
   width: 100%;
   max-width: 1160px;
@@ -49,7 +55,7 @@ img {
 }
 
 /* =========================================
-   1. HEADER & HERO
+   1. HEADER & NAVBAR (COMPARTILHADO)
    ========================================= */
 .hero-section {
   background-color: var(--bg-light);
@@ -129,7 +135,22 @@ img {
   opacity: 1 !important;
 }
 
-/* Composição Hero */
+.nav-links a.btn-primary.active {
+  background-color: var(--brand-green);
+  border-color: var(--brand-green);
+  color: var(--text-light) !important;
+  text-decoration: none !important;
+}
+
+.nav-links a.btn-primary.active:hover {
+  background-color: #3a752f;
+  border-color: #3a752f;
+  color: var(--text-light) !important;
+}
+
+/* =========================================
+   2. HERO DA PÁGINA INICIAL (index.html)
+   ========================================= */
 .hero-content {
   position: relative;
   display: flex;
@@ -197,7 +218,7 @@ img {
 }
 
 /* =========================================
-   2. PILARES (FAIXA ESCURA)
+   3. PILARES (FAIXA ESCURA)
    ========================================= */
 .pillars-section {
   background-color: var(--bg-dark-pillars);
@@ -255,7 +276,7 @@ img {
 }
 
 /* =========================================
-   3. SOBRE O IFMAKER
+   4. SOBRE O IFMAKER
    ========================================= */
 .about-section {
   background-color: var(--bg-dark);
@@ -310,7 +331,7 @@ img {
 }
 
 /* =========================================
-   4. REGRAS DA CASA & REGULAMENTO
+   5. REGRAS DA CASA & REGULAMENTO
    ========================================= */
 .rules-section {
   background: linear-gradient(90deg, #e7e7e7 0%, #f5f5f5 50%, #ffffff 100%);
@@ -411,23 +432,80 @@ img {
   margin-bottom: 14px;
 }
 
-.scroll-top-arrow {
-  display: block;
-  text-align: center;
-  margin-top: 32px;
-  font-size: 24px;
-  color: #888888;
-  text-decoration: none;
-  transition: color 0.2s ease, transform 0.2s ease;
+.regulation-cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 36px;
 }
 
-.scroll-top-arrow:hover {
-  color: var(--brand-green);
-  transform: translateY(-3px);
+.regulation-cta .btn-primary {
+  display: inline-block;
+  text-align: center;
+  letter-spacing: 0.04em;
 }
 
 /* =========================================
-   5. FOOTER
+   6. SEÇÃO COMPARTILHADA: ONDE FICA O LABORATÓRIO?
+   (Usada em explore.html e agendamento.html)
+   ========================================= */
+.location-section {
+  background-color: #161f20;
+  color: var(--text-light);
+  padding: 84px 0;
+}
+
+.location-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.location-info h2 {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 4vw, 48px);
+  font-weight: 400;
+  line-height: 1.1;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.location-info h2 .highlight-green {
+  margin-top: 0;
+  padding: 2px 12px 4px;
+}
+
+.location-info p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #e4e4e4;
+  max-width: 420px;
+  margin-bottom: 28px;
+}
+
+.location-map-btn {
+  font-size: 12px;
+  padding: 10px 22px;
+}
+
+.location-visual {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.location-visual img {
+  width: 100%;
+  max-width: 580px;
+  height: auto;
+  object-fit: cover;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* =========================================
+   7. FOOTER (PRINCIPAL & COMPACTO COMPARTILHADO)
    ========================================= */
 .footer-section {
   background-color: var(--bg-dark);
@@ -513,6 +591,30 @@ img {
   line-height: 1.65;
 }
 
+/* Variante Compacta do Rodapé (equipamentos, explore e agendamento) */
+.footer-compact,
+.footer-explore,
+.footer-agen {
+  padding-top: 56px;
+}
+
+.footer-compact .footer-top,
+.footer-explore .footer-top,
+.footer-agen .footer-top {
+  margin-bottom: 48px;
+}
+
+.footer-compact-info,
+.footer-explore-info,
+.footer-agen-info {
+  text-align: right;
+  color: var(--text-muted);
+  font-size: 13.5px;
+  line-height: 1.65;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+}
+
 .footer-bottom {
   display: flex;
   justify-content: flex-end;
@@ -522,7 +624,7 @@ img {
 }
 
 /* =========================================
-   RESPONSIVIDADE (TABLETS E CELULARES)
+   RESPONSIVIDADE GLOBAL E PÁGINA INICIAL
    ========================================= */
 @media (max-width: 1024px) {
   .container {
@@ -553,12 +655,43 @@ img {
   }
 }
 
+@media (max-width: 860px) {
+  .location-section {
+    padding: 56px 0;
+  }
+
+  .location-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    text-align: center;
+  }
+
+  .location-info p {
+    margin: 0 auto 24px;
+    max-width: 500px;
+  }
+
+  .location-visual {
+    justify-content: center;
+  }
+
+  .location-visual img {
+    max-width: 560px;
+  }
+
+  .footer-compact-info,
+  .footer-explore-info,
+  .footer-agen-info {
+    text-align: left;
+  }
+}
+
 @media (max-width: 768px) {
   .container {
     padding: 0 16px;
   }
 
-  /* Logo no topo e os 4 links lado a lado em uma única linha abaixo dela */
+  /* Logo no topo e os 4 links lado a lado abaixo dela */
   .navbar {
     flex-direction: row;
     flex-wrap: wrap;
@@ -580,7 +713,6 @@ img {
     height: 115px;
   }
 
-  /* Faz os 4 itens das duas <ul> se comportarem como irmãos lado a lado */
   .nav-links {
     display: contents;
   }
@@ -595,7 +727,7 @@ img {
     font-size: 10.5px !important;
   }
 
-  /* Hero limpo e com espaçamento correto */
+  /* Hero */
   .hero-section {
     padding-bottom: 44px;
   }
@@ -616,7 +748,6 @@ img {
     margin-top: 15px;
   }
 
-  /* Mantém a quebra de linha original ("Transforme" / "todas as suas") para não grudar as palavras */
   .hero-top-text br {
     display: inline;
   }
@@ -752,6 +883,21 @@ img {
   }
 }
 
+@media (max-width: 540px) {
+  .location-info h2 {
+    font-size: clamp(20px, 6vw, 26px);
+  }
+
+  .location-info p {
+    font-size: 13.5px;
+  }
+
+  .location-map-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
 @media (max-width: 420px) {
   .container {
     padding: 0 12px;
@@ -794,6 +940,10 @@ img {
     padding-left: 12px;
   }
 
+  .regulation-cta .btn-primary {
+    width: 100%;
+  }
+
   .footer-top {
     flex-direction: column;
     align-items: flex-start;
@@ -803,5 +953,11 @@ img {
   .btn-outline {
     width: 100%;
     text-align: center;
+  }
+}
+
+@media (max-width: 375px) {
+  .location-info h2 {
+    font-size: 18.5px;
   }
 }
