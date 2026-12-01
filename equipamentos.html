@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,10 +8,13 @@
   <link rel="shortcut icon" href="img/logoificone.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="stylesequip.css">
 </head>
+
 <body class="equipamentos-page">
 
   <!-- HEADER & BANNER HERO -->
@@ -22,7 +26,8 @@
       </ul>
 
       <a href="index.html" class="logo">
-        <img src="img/logo-cabecalho-referencia.png" alt="Logomarca do laboratório Lab IFMAKER" class="logo-header-img-png">
+        <img src="img/logo-cabecalho-referencia.png" alt="Logomarca do laboratório Lab IFMAKER"
+          class="logo-header-img-png">
       </a>
 
       <ul class="nav-links">
@@ -37,7 +42,8 @@
           <h1>NOSSOS<br>EQUIPAMENTOS</h1>
           <p>
             Explore a estrutura do nosso laboratório.<br>
-            Conheça os equipamentos e recursos disponíveis para transformar ideias em projetos reais, experimentar novas tecnologias e desenvolver soluções inovadoras.
+            Conheça os equipamentos e recursos disponíveis para transformar ideias em projetos reais, experimentar novas
+            tecnologias e desenvolver soluções inovadoras.
           </p>
 
           <a href="#recursos" class="equip-scroll-link">
@@ -59,7 +65,8 @@
       <h2 class="resources-title">EXPLORE NOSSOS RECURSOS</h2>
 
       <div class="resources-carousel-wrapper">
-        <button type="button" class="carousel-nav-btn carousel-prev-btn" id="carouselPrevBtn" aria-label="Equipamento anterior">‹</button>
+        <button type="button" class="carousel-nav-btn carousel-prev-btn" id="carouselPrevBtn"
+          aria-label="Equipamento anterior">‹</button>
 
         <div class="resources-track" id="resourcesTrack">
           <!-- 1 -->
@@ -171,7 +178,8 @@
           </article>
         </div>
 
-        <button type="button" class="carousel-nav-btn carousel-next-btn" id="carouselNextBtn" aria-label="Próximo equipamento">›</button>
+        <button type="button" class="carousel-nav-btn carousel-next-btn" id="carouselNextBtn"
+          aria-label="Próximo equipamento">›</button>
       </div>
     </div>
   </section>
@@ -185,7 +193,10 @@
           <span id="detailTitle">CORTE À LASER</span>
         </h2>
         <p class="machine-desc" id="detailDesc">
-          A máquina de corte a laser utiliza um feixe de luz concentrado de alta potência para cortar ou gravar materiais com precisão milimétrica. Sua função principal é automatizar o processo de separação térmica de chapas e peças, eliminando o desgaste mecânico e garantindo acabamento limpo e sem rebarbas em metais, acrílicos ou madeiras.
+          A máquina de corte a laser utiliza um feixe de luz concentrado de alta potência para cortar ou gravar
+          materiais com precisão milimétrica. Sua função principal é automatizar o processo de separação térmica de
+          chapas e peças, eliminando o desgaste mecânico e garantindo acabamento limpo e sem rebarbas em metais,
+          acrílicos ou madeiras.
         </p>
         <a href="#" id="detailTutorialBtn" class="btn-outline">VER TUTORIAL</a>
       </div>
@@ -200,15 +211,18 @@
     <div class="container">
       <div class="footer-top">
         <img src="img/logo-completa-branca.png" alt="Logo do labIFMaker branca" class="footer-logo-img">
-        
+
         <div class="footer-socials">
-          <a href="https://www.instagram.com/bri.ifmaker?cnvx=Mm1rbmpwdGdlOHlt" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <a href="https://www.instagram.com/bri.ifmaker?cnvx=Mm1rbmpwdGdlOHlt" target="_blank"
+            rel="noopener noreferrer" aria-label="Instagram">
             <img src="img/Instagram - Logo.png" alt="Instagram">
           </a>
-          <a href="https://youtube.com/@ifspbirigui_oficial?si=RPS4VfNi-ewZFpLQ" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+          <a href="https://youtube.com/@ifspbirigui_oficial?si=RPS4VfNi-ewZFpLQ" target="_blank"
+            rel="noopener noreferrer" aria-label="YouTube">
             <img src="img/youtube - logo.png" alt="YouTube">
           </a>
-          <a href="https://www.facebook.com/share/18tACZbiPh/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <a href="https://www.facebook.com/share/18tACZbiPh/" target="_blank" rel="noopener noreferrer"
+            aria-label="Facebook">
             <img src="img/Facebook - logo.png" alt="Facebook">
           </a>
         </div>
@@ -334,7 +348,14 @@
     if (track && prevBtn && nextBtn) {
       const getStep = () => {
         const card = track.querySelector('.resource-card');
-        return card ? (card.offsetWidth + 24) * 2 : 560;
+        if (!card) return 280;
+
+        // Pega o gap atual definido no CSS (16px no mobile, 20px no tablet, 24px no desktop)
+        const gap = parseFloat(getComputedStyle(track).gap) || 24;
+        // No celular e tablet (<= 860px) passa de 1 em 1; no desktop passa de 2 em 2
+        const cardsPerStep = window.innerWidth <= 860 ? 1 : 2;
+
+        return (card.offsetWidth + gap) * cardsPerStep;
       };
 
       nextBtn.addEventListener('click', () => {
@@ -396,4 +417,5 @@
   </script>
 
 </body>
+
 </html>
