@@ -8,65 +8,75 @@
   padding-bottom: 44px;
 }
 
-/* Banner Hero Agendamento */
+/* Destaque do botão ativo no cabeçalho quando estiver na página de Agendamento */
+.agendamento-page .nav-links a.btn-primary.active {
+  font-weight: 800 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+}
+
+/* =========================================
+   1. BANNER HERO AGENDAMENTO (Idêntico ao modelo com planta saindo no topo)
+   ========================================= */
 .agen-hero-banner {
   position: relative;
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
+  grid-template-columns: 0.9fr 1.1fr;
   align-items: center;
   border-radius: 28px;
-  overflow: hidden;
-  margin-top: 12px;
-  padding: 56px 56px;
+  overflow: visible;
+  margin-top: 32px;
+  padding: 68px 64px;
   background-color: #161f20;
   color: var(--text-light);
-  min-height: 480px;
-  gap: 28px;
+  min-height: 550px;
+  gap: 16px;
 }
 
 .agen-hero-text {
   position: relative;
-  z-index: 2;
+  z-index: 3;
 }
 
 .agen-hero-text h1 {
   font-family: var(--font-display);
-  font-size: clamp(24px, 3.6vw, 46px);
+  font-size: clamp(44px, 6.2vw, 84px);
   font-weight: 400;
-  line-height: 1.1;
+  line-height: 0.95;
   text-transform: uppercase;
-  white-space: nowrap;
-  margin-bottom: 24px;
+  margin-bottom: 30px;
 }
 
 .agen-hero-text h1 .highlight-green {
   margin-top: 0;
-  padding: 4px 14px 5px;
+  margin-bottom: 4px;
+  padding: 4px 16px 6px;
 }
 
 .agen-hero-text h2 {
   font-family: var(--font-body);
-  font-size: clamp(16px, 2vw, 20px);
+  font-size: clamp(18px, 2.2vw, 23px);
   font-weight: 700;
   color: var(--text-light);
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .agen-hero-text p {
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.6;
   color: #dcdcdc;
-  max-width: 440px;
-  margin-bottom: 28px;
+  max-width: 460px;
+  margin-bottom: 32px;
 }
 
 .btn-portal {
   display: inline-block;
-  padding: 11px 22px;
+  padding: 12px 24px;
   border: 1.5px solid var(--text-light);
   color: var(--text-light);
   text-decoration: none;
-  font-size: 12.5px;
+  font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.02em;
   transition: all 0.25s ease;
@@ -80,23 +90,28 @@
 
 .agen-hero-visual {
   position: relative;
-  z-index: 1;
+  z-index: 2;
+  height: 100%;
   display: flex;
   justify-content: flex-end;
   align-items: center;
-  margin-top: -56px;
-  margin-bottom: -56px;
-  margin-right: -56px;
+  pointer-events: none;
 }
 
 .agen-hero-visual img {
-  width: 100%;
-  max-width: 500px;
+  position: absolute;
+  right: -28px;
+  top: 46%;
+  transform: translateY(-50%);
+  width: 116%;
+  max-width: 585px;
   height: auto;
   object-fit: contain;
 }
 
-/* Passo a Passo do Portal (01 a 07) */
+/* =========================================
+   2. PASSO A PASSO DO PORTAL (01 a 07)
+   ========================================= */
 .step-section {
   padding: 84px 0;
   color: var(--text-light);
@@ -186,15 +201,24 @@
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
 }
 
-/* Responsividade Agendamento */
-@media (max-width: 1040px) {
+/* =========================================
+   3. RESPONSIVIDADE AGENDAMENTO
+   ========================================= */
+@media (max-width: 1080px) {
   .agen-hero-banner {
-    padding: 44px 36px;
-    min-height: 420px;
+    padding: 52px 44px;
+    min-height: 460px;
   }
 
   .agen-hero-text h1 {
-    font-size: clamp(22px, 3.3vw, 36px);
+    font-size: clamp(36px, 5vw, 60px);
+  }
+
+  .agen-hero-visual img {
+    right: -18px;
+    top: 47%;
+    width: 120%;
+    max-width: 530px;
   }
 }
 
@@ -209,11 +233,13 @@
     padding: 44px 28px;
     min-height: auto;
     border-radius: 22px;
+    overflow: hidden;
   }
 
   .agen-hero-text h1 {
-    font-size: clamp(24px, 5.8vw, 40px);
-    margin-bottom: 18px;
+    font-size: clamp(34px, 8vw, 52px);
+    line-height: 0.98;
+    margin-bottom: 22px;
   }
 
   .agen-hero-text p {
@@ -275,7 +301,8 @@
   }
 
   .agen-hero-text h1 {
-    font-size: clamp(19px, 6.2vw, 28px);
+    font-size: clamp(28px, 8.8vw, 38px);
+    margin-bottom: 18px;
   }
 
   .agen-hero-text h2 {
@@ -325,12 +352,11 @@
   }
 
   .agen-hero-text h1 {
-    font-size: 17.5px;
-    letter-spacing: -0.02em;
+    font-size: 25px;
   }
 
   .agen-hero-text h1 .highlight-green {
-    padding: 3px 8px 4px;
+    padding: 3px 10px 4px;
   }
 
   .step-content h2 {

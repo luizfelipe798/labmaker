@@ -8,24 +8,30 @@
   padding-bottom: 44px;
 }
 
-/* Banner Verde Arredondado */
+/* =========================================
+   1. BANNER VERDE COM TEXTURA & VR EM DESTAQUE
+   ========================================= */
 .equip-hero-banner {
   position: relative;
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
   align-items: center;
   border-radius: 28px;
-  overflow: hidden;
-  margin-top: 12px;
-  padding: 56px 56px 48px;
-  background: radial-gradient(circle at 75% 40%, #0b5d3b 0%, #063b26 55%, #04281a 100%);
+  overflow: visible;
+  margin-top: 28px;
+  padding: 68px 64px 56px;
+  background-color: #063b26;
+  background-image: url("img/fundo-verde-especifico.png");
+  background-size: 118% 126%;
+  background-position: center;
+  background-repeat: no-repeat;
   color: var(--text-light);
-  min-height: 490px;
+  min-height: 550px;
 }
 
 .equip-hero-text {
   position: relative;
-  z-index: 2;
+  z-index: 3;
 }
 
 .equip-hero-text h1 {
@@ -42,7 +48,7 @@
   line-height: 1.6;
   color: #e6f2ec;
   max-width: 450px;
-  margin-bottom: 52px;
+  margin-bottom: 56px;
 }
 
 .equip-scroll-link {
@@ -69,22 +75,27 @@
 
 .equip-hero-visual {
   position: relative;
-  z-index: 1;
+  z-index: 2;
+  height: 100%;
   display: flex;
   justify-content: flex-end;
   align-items: flex-end;
-  margin-bottom: -48px;
-  margin-right: -36px;
+  pointer-events: none;
 }
 
 .equip-hero-visual img {
-  width: 100%;
-  max-width: 500px;
+  position: absolute;
+  bottom: -56px; /* Mantém a base perfeitamente alinhada com o fundo do banner */
+  right: -18px;
+  width: 124%;
+  max-width: 630px; /* Aumenta a altura para o topo do VR ultrapassar suavemente a borda superior */
   height: auto;
   object-fit: contain;
 }
 
-/* Carrossel: Explore Nossos Recursos */
+/* =========================================
+   2. CARROSSEL: EXPLORE NOSSOS RECURSOS
+   ========================================= */
 .resources-section {
   background-color: var(--bg-dark);
   color: var(--text-light);
@@ -224,7 +235,9 @@
   right: -18px;
 }
 
-/* Painel Dinâmico do Equipamento Selecionado */
+/* =========================================
+   3. PAINEL DINÂMICO DO EQUIPAMENTO SELECIONADO
+   ========================================= */
 .machine-detail-section {
   position: relative;
   background-color: var(--bg-dark);
@@ -298,8 +311,22 @@
   object-fit: contain;
 }
 
-/* Responsividade Equipamentos */
+/* =========================================
+   RESPONSIVIDADE EQUIPAMENTOS
+   ========================================= */
 @media (max-width: 1024px) {
+  .equip-hero-banner {
+    min-height: 440px;
+    padding: 48px 40px 44px;
+  }
+
+  .equip-hero-visual img {
+    bottom: -44px;
+    right: -12px;
+    width: 124%;
+    max-width: 500px;
+  }
+
   .resources-track {
     grid-auto-columns: calc(33.333% - 16px);
   }
@@ -319,6 +346,8 @@
     padding: 40px 32px 36px;
     min-height: auto;
     border-radius: 22px;
+    overflow: hidden;
+    background-size: 120% 120%;
   }
 
   .equip-hero-text h1 {

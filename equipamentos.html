@@ -1,21 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Equipamentos - Lab IFMaker IFSP Campus Birigui</title>
+  <title>Equipamentos - Lab IFMaker IFSP Câmpus Birigui</title>
   <link rel="shortcut icon" href="img/logoificone.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="stylesequip.css">
 </head>
-
-<body class="equipamentos-page">
+<body class="equip-page">
 
   <!-- HEADER & BANNER HERO -->
   <header class="equip-header-wrapper">
@@ -26,8 +22,7 @@
       </ul>
 
       <a href="index.html" class="logo">
-        <img src="img/logo-cabecalho-referencia.png" alt="Logomarca do laboratório Lab IFMAKER"
-          class="logo-header-img-png">
+        <img src="img/logo-cabecalho-referencia.png" alt="Logomarca do laboratório Lab IFMAKER" class="logo-header-img-png">
       </a>
 
       <ul class="nav-links">
@@ -39,169 +34,181 @@
     <div class="container">
       <div class="equip-hero-banner">
         <div class="equip-hero-text">
-          <h1>NOSSOS<br>EQUIPAMENTOS</h1>
+          <h1>
+            NOSSOS<br>
+            EQUIPAMENTOS
+          </h1>
+
           <p>
             Explore a estrutura do nosso laboratório.<br>
-            Conheça os equipamentos e recursos disponíveis para transformar ideias em projetos reais, experimentar novas
-            tecnologias e desenvolver soluções inovadoras.
+            Conheça os equipamentos e recursos disponíveis para transformar ideias em projetos reais, experimentar novas tecnologias e desenvolver soluções inovadoras.
           </p>
 
-          <a href="#recursos" class="equip-scroll-link">
+          <a href="#resourcesSection" class="equip-scroll-link">
             <span class="equip-down-arrow">↓</span>
             <span>Conheça o<br>nosso ambiente</span>
           </a>
         </div>
 
         <div class="equip-hero-visual">
-          <img src="img/oculos-vr.png" alt="Homem utilizando um óculos VR.">
+          <img src="img/oculos-vr.png" alt="Estudante utilizando óculos de realidade virtual no Lab IFMaker">
         </div>
       </div>
     </div>
   </header>
 
-  <!-- SEÇÃO 2: CARROSSEL EXPLORE NOSSOS RECURSOS (12 Equipamentos) -->
-  <section id="recursos" class="resources-section">
+  <!-- SEÇÃO 2: CARROSSEL DE RECURSOS -->
+  <section id="resourcesSection" class="resources-section">
     <div class="container">
       <h2 class="resources-title">EXPLORE NOSSOS RECURSOS</h2>
 
       <div class="resources-carousel-wrapper">
-        <button type="button" class="carousel-nav-btn carousel-prev-btn" id="carouselPrevBtn"
-          aria-label="Equipamento anterior">‹</button>
+        <button type="button" id="carouselPrevBtn" class="carousel-nav-btn carousel-prev-btn" aria-label="Equipamento anterior">‹</button>
 
-        <div class="resources-track" id="resourcesTrack">
-          <!-- 1 -->
-          <article class="resource-card active-card" data-equip="corte-laser">
+        <div id="resourcesTrack" class="resources-track">
+          <!-- 01: Corte a laser -->
+          <article class="resource-card active-card" data-equip="corte-laser" data-tutorial="https://youtu.be/U2kwYYgp2B0?si=CC-VHmsJlkydoa9m">
             <div class="resource-img-box">
               <img src="img/cortealaser.png" alt="Máquina de Corte à Laser">
             </div>
             <h3>Máquina de Corte à Laser</h3>
-            <button type="button" class="btn-resource" data-equip="corte-laser">VER MAIS</button>
+            <button type="button" class="btn-resource">VER MAIS</button>
           </article>
 
-          <!-- 2 -->
-          <article class="resource-card" data-equip="ender-6">
+          <!-- 02: Creality Ender-6 -->
+          <article class="resource-card" data-equip="ender-6" data-tutorial="https://youtu.be/h4h9bgU0Z_o?si=IeQ7z2x6sMKRFaZf">
             <div class="resource-img-box">
-              <img src="img/impressora-ender6.png" alt="Máquina de Impressão 3D Creality Ender-6">
+              <img src="img/impressora-ender6.png" alt="Máquina Creality Ender-6">
             </div>
             <h3>Máquina Creality Ender-6</h3>
-            <button type="button" class="btn-resource" data-equip="ender-6">VER MAIS</button>
+            <button type="button" class="btn-resource">VER MAIS</button>
           </article>
 
-          <!-- 3 -->
-          <article class="resource-card" data-equip="ender-3">
+          <!-- 03: Creality Ender 3 Pro -->
+          <article class="resource-card" data-equip="ender-3-pro" data-tutorial="https://youtu.be/udmY2mPl3kY?si=ZgsAHo_dwKyn1Cpo">
             <div class="resource-img-box">
-              <img src="img/impressora-ender3.png" alt="Máquina de Impressão 3D Creality Ender-3 Pro">
+              <img src="img/impressora-ender3.png" alt="Máquina Creality Ender 3 Pro">
             </div>
-            <h3>Máquina Creality Ender-3 Pro</h3>
-            <button type="button" class="btn-resource" data-equip="ender-3">VER MAIS</button>
+            <h3>Máquina Creality Ender 3 Pro</h3>
+            <button type="button" class="btn-resource">VER MAIS</button>
           </article>
 
-          <!-- 4 -->
-          <article class="resource-card" data-equip="scanner-3d">
+          <!-- 04: Scanner 3D -->
+          <article class="resource-card" data-equip="scanner-3d" data-tutorial="https://youtu.be/rJjMH3tRGes?si=JaQiZG-mL6vwTvBh">
             <div class="resource-img-box">
-              <img src="img/scanner-3d.png" alt="Máquina de Scanner 3D">
+              <img src="img/scanner-3d.png" alt="Scanner 3D">
             </div>
             <h3>Scanner 3D</h3>
-            <button type="button" class="btn-resource" data-equip="scanner-3d">VER MAIS</button>
+            <button type="button" class="btn-resource">VER MAIS</button>
           </article>
 
-          <!-- 5 -->
-          <article class="resource-card" data-equip="prensa-termica">
+          <!-- 05: Prensa Térmica -->
+          <article class="resource-card" data-equip="prensa-termica" data-tutorial="https://youtu.be/87j6qDO-gEs?si=u0y0RaeXJgAFrfhb">
             <div class="resource-img-box">
-              <img src="img/prensa-termica.png" alt="Máquina de Prensa Térmica">
+              <img src="img/prensa-termica.png" alt="Prensa Térmica">
             </div>
-            <h3>Prensa térmica</h3>
-            <button type="button" class="btn-resource" data-equip="prensa-termica">VER MAIS</button>
+            <h3>Prensa Térmica</h3>
+            <button type="button" class="btn-resource">VER MAIS</button>
           </article>
 
-          <!-- 6 -->
-          <article class="resource-card" data-equip="plotter-impressao">
+          <!-- 06: Plotter de Impressão -->
+          <article class="resource-card" data-equip="plotter-impressao" data-tutorial="https://youtu.be/SaDPrb8aHaQ?si=pnpkvLptY7gzUO_K">
             <div class="resource-img-box">
-              <img src="img/plotter-impressao.png" alt="Plotter de impressão">
+              <img src="img/plotter-impressao.png" alt="Plotter de Impressão">
             </div>
-            <h3>Plotter de impressão</h3>
-            <button type="button" class="btn-resource" data-equip="plotter-impressao">VER MAIS</button>
+            <h3>Plotter de Impressão</h3>
+            <button type="button" class="btn-resource">VER MAIS</button>
           </article>
 
-          <!-- 7 -->
-          <article class="resource-card" data-equip="plotter-recorte">
+          <!-- 07: Plotter de Recorte -->
+          <article class="resource-card" data-equip="plotter-recorte" data-tutorial="https://youtube.com/playlist?list=PLWd8UV4MdsTT0D5P2sIuNHg7v9UIwGtdK&si=Z2dDVdY7Ph6C_pqB">
             <div class="resource-img-box">
-              <img src="img/plotter-recorte.png" alt="Plotter de recorte">
+              <img src="img/plotter-recorte.png" alt="Plotter de Recorte">
             </div>
-            <h3>Plotter de recorte</h3>
-            <button type="button" class="btn-resource" data-equip="plotter-recorte">VER MAIS</button>
+            <h3>Plotter de Recorte</h3>
+            <button type="button" class="btn-resource">VER MAIS</button>
           </article>
 
-          <!-- 8 -->
-          <article class="resource-card" data-equip="lixadeira-serra">
+          <!-- 08: Lixadeira e Serra Tico-Tico -->
+          <article class="resource-card" data-equip="lixadeira-serra" data-tutorial="https://youtu.be/VRHbTCN7VbE?si=N86dUcVTPTVgRVoF">
             <div class="resource-img-box">
-              <img src="img/lixadeira-serra-ticotico.png" alt="Lixadeira e a Serra tico-tico">
+              <img src="img/lixadeira-serra-ticotico.png" alt="Lixadeira e Serra Tico-Tico">
             </div>
-            <h3>Lixadeira e a Serra tico-tico</h3>
-            <button type="button" class="btn-resource" data-equip="lixadeira-serra">VER MAIS</button>
+            <h3>Lixadeira e Serra Tico-Tico</h3>
+            <button type="button" class="btn-resource">VER MAIS</button>
           </article>
 
-          <!-- 9 -->
-          <article class="resource-card" data-equip="prototipadora-circuito">
+          <!-- 09: Prototipadora de Circuito -->
+          <article class="resource-card" data-equip="prototipadora-circuito" data-tutorial="https://youtube.com/playlist?list=PL0BzMf8vqX-dQltUnxZL8nrT6NtVMj8GY&si=IJaPC35bdOzVRseZ">
             <div class="resource-img-box">
-              <img src="img/prototipadora-circuito.png" alt="Prototipadora de circuito">
+              <img src="img/prototipadora-circuito.png" alt="Prototipadora de Circuito">
             </div>
-            <h3>Prototipadora de circuito</h3>
-            <button type="button" class="btn-resource" data-equip="prototipadora-circuito">VER MAIS</button>
+            <h3>Prototipadora de Circuito</h3>
+            <button type="button" class="btn-resource">VER MAIS</button>
           </article>
 
-          <!-- 10 -->
-          <article class="resource-card" data-equip="bancada-eletronica">
+          <!-- 10: Bancadas de Sistemas Elétricos -->
+          <article class="resource-card" data-equip="bancada-eletrica" data-tutorial="https://youtu.be/1WIWrmc-rBk?si=mIa96ivw5BftH_DG">
             <div class="resource-img-box">
-              <img src="img/bancada-sistemas-eletronico.png" alt="Bancada de sistemas eletrônicos">
+              <img src="img/bancada-sistemas-eletronico.png" alt="Bancadas de Sistemas Elétricos">
             </div>
-            <h3>Bancada de sistemas eletrônicos</h3>
-            <button type="button" class="btn-resource" data-equip="bancada-eletronica">VER MAIS</button>
+            <h3>Bancadas de Sistemas Elétricos</h3>
+            <button type="button" class="btn-resource">VER MAIS</button>
           </article>
 
-          <!-- 11 -->
-          <article class="resource-card" data-equip="ferramentas">
+          <!-- 11: Ferramentas -->
+          <article class="resource-card" data-equip="ferramentas" data-tutorial="https://youtu.be/5JxN3ELqo9I?si=5I0YO-u0Q_hd4di-">
             <div class="resource-img-box">
               <img src="img/ferramentas.png" alt="Ferramentas">
             </div>
             <h3>Ferramentas</h3>
-            <button type="button" class="btn-resource" data-equip="ferramentas">VER MAIS</button>
+            <button type="button" class="btn-resource">VER MAIS</button>
           </article>
 
-          <!-- 12 -->
-          <article class="resource-card" data-equip="robotica-arduino">
+          <!-- 12: Kits de Robótica e Arduino -->
+          <article class="resource-card" data-equip="kits-robotica" data-tutorial="https://youtu.be/sv9dDtYnE1g?si=jMsICmZ0oPnmp4PY">
             <div class="resource-img-box">
-              <img src="img/robotica-arduino.png" alt="Kits de robótica e Arduino">
+              <img src="img/robotica-arduino.png" alt="Kits de Robótica e Arduino">
             </div>
-            <h3>Kits de robótica e Arduino</h3>
-            <button type="button" class="btn-resource" data-equip="robotica-arduino">VER MAIS</button>
+            <h3>Kits de Robótica e Arduino</h3>
+            <button type="button" class="btn-resource">VER MAIS</button>
           </article>
         </div>
 
-        <button type="button" class="carousel-nav-btn carousel-next-btn" id="carouselNextBtn"
-          aria-label="Próximo equipamento">›</button>
+        <button type="button" id="carouselNextBtn" class="carousel-nav-btn carousel-next-btn" aria-label="Próximo equipamento">›</button>
       </div>
     </div>
   </section>
 
-  <!-- SEÇÃO 3: PAINEL DINÂMICO DO EQUIPAMENTO SELECIONADO -->
-  <section id="detalhe-equipamento" class="machine-detail-section machine-single-view">
-    <div class="container machine-grid" id="machineDetailContainer">
-      <div class="machine-info">
-        <h2>
-          <span class="highlight-green" id="detailTag">MÁQUINA</span><br>
-          <span id="detailTitle">CORTE À LASER</span>
-        </h2>
-        <p class="machine-desc" id="detailDesc">
-          A máquina de corte a laser utiliza um feixe de luz concentrado de alta potência para cortar ou gravar
-          materiais com precisão milimétrica. Sua função principal é automatizar o processo de separação térmica de
-          chapas e peças, eliminando o desgaste mecânico e garantindo acabamento limpo e sem rebarbas em metais,
-          acrílicos ou madeiras.
-        </p>
-        <a href="#" id="detailTutorialBtn" class="btn-outline">VER TUTORIAL</a>
-      </div>
-      <div class="machine-visual">
-        <img id="detailImg" src="img/cortealaser.png" alt="Máquina de Corte à Laser">
+  <!-- SEÇÃO 3: DETALHES DO EQUIPAMENTO SELECIONADO -->
+  <section id="machineDetailSection" class="machine-detail-section machine-single-view">
+    <div class="container">
+      <div id="machineDetailGrid" class="machine-grid">
+        <div class="machine-info">
+          <h2 id="machineTitle">
+            <span class="highlight-green">MÁQUINA</span><br>
+            DE CORTE<br>
+            A LASER
+          </h2>
+
+          <p id="machineDesc" class="machine-desc">
+            A máquina de corte a laser permite realizar cortes e gravações de alta precisão em diversos materiais, como MDF, acrílico, papelão e couro. Muito utilizada na prototipagem rápida, fabricação digital e desenvolvimento de projetos educacionais e criativos, oferece excelente acabamento e repetibilidade.
+          </p>
+
+          <a 
+            id="machineTutorialBtn"
+            href="https://youtu.be/U2kwYYgp2B0?si=CC-VHmsJlkydoa9m" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="btn-outline"
+          >
+            VER TUTORIAL
+          </a>
+        </div>
+
+        <div class="machine-visual">
+          <img id="machineImg" src="img/cortealaser.png" alt="Máquina de Corte à Laser">
+        </div>
       </div>
     </div>
   </section>
@@ -211,18 +218,15 @@
     <div class="container">
       <div class="footer-top">
         <img src="img/logo-completa-branca.png" alt="Logo do labIFMaker branca" class="footer-logo-img">
-
+        
         <div class="footer-socials">
-          <a href="https://www.instagram.com/bri.ifmaker?cnvx=Mm1rbmpwdGdlOHlt" target="_blank"
-            rel="noopener noreferrer" aria-label="Instagram">
+          <a href="https://www.instagram.com/bri.ifmaker?cnvx=Mm1rbmpwdGdlOHlt" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
             <img src="img/Instagram - Logo.png" alt="Instagram">
           </a>
-          <a href="https://youtube.com/@ifspbirigui_oficial?si=RPS4VfNi-ewZFpLQ" target="_blank"
-            rel="noopener noreferrer" aria-label="YouTube">
+          <a href="https://youtube.com/@ifspbirigui_oficial?si=RPS4VfNi-ewZFpLQ" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
             <img src="img/youtube - logo.png" alt="YouTube">
           </a>
-          <a href="https://www.facebook.com/share/18tACZbiPh/" target="_blank" rel="noopener noreferrer"
-            aria-label="Facebook">
+          <a href="https://www.facebook.com/share/18tACZbiPh/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
             <img src="img/Facebook - logo.png" alt="Facebook">
           </a>
         </div>
@@ -230,7 +234,7 @@
 
       <div class="footer-compact-info">
         <p>Rua Pedro Cavalo 709, Residencial Portal da Pérola II, Birigui-SP, CEP 16.201-407</p>
-        <p>(18) 12345-6789 · Laboratório de fabricação e prototipagem</p>
+        <p>Laboratório de fabricação e prototipagem</p>
       </div>
 
       <div class="footer-bottom">
@@ -239,108 +243,8 @@
     </div>
   </footer>
 
-  <!-- Script: Carrossel Contínuo + Exibição Dinâmica do Equipamento -->
   <script>
-    const equipamentosData = {
-      'corte-laser': {
-        tag: 'MÁQUINA',
-        title: 'CORTE À LASER',
-        desc: 'A máquina de corte a laser utiliza um feixe de luz concentrado de alta potência para cortar ou gravar materiais com precisão milimétrica. Sua função principal é automatizar o processo de separação térmica de chapas e peças, eliminando o desgaste mecânico e garantindo acabamento limpo e sem rebarbas em metais, acrílicos ou madeiras.',
-        img: 'img/cortealaser.png',
-        alt: 'Máquina de Corte à Laser',
-        tutorial: '#'
-      },
-      'ender-6': {
-        tag: 'MÁQUINA',
-        title: 'CREALITY ENDER-6',
-        desc: 'A impressora 3D constrói objetos físicos tridimensionais a partir de modelos digitais através da deposição de material camada por camada. Sua função principal é viabilizar a manufatura aditiva, permitindo criar protótipos rápidos, ferramentas e peças finais com geometrias complexas e desperdício quase zero de matéria-prima.',
-        img: 'img/impressora-ender6.png',
-        alt: 'Máquina de Impressão 3D Creality Ender-6',
-        tutorial: '#'
-      },
-      'ender-3': {
-        tag: 'MÁQUINA',
-        title: 'CREALITY ENDER-3 PRO',
-        desc: 'A impressora 3D constrói objetos físicos tridimensionais a partir de modelos digitais através da deposição de material camada por camada. Sua função principal é viabilizar a manufatura aditiva, permitindo criar protótipos rápidos, ferramentas e peças finais com geometrias complexas e desperdício quase zero de matéria-prima.',
-        img: 'img/impressora-ender3.png',
-        alt: 'Máquina de Impressão 3D Creality Ender-3 Pro',
-        tutorial: '#'
-      },
-      'scanner-3d': {
-        tag: 'SCANNER',
-        title: '3D',
-        desc: 'Scanner 3D é um equipamento utilizado para capturar a forma, as dimensões e os detalhes de objetos ou ambientes, transformando-os em modelos digitais tridimensionais. Ele funciona por meio de lasers, luz ou sensores que identificam a profundidade e as medidas da superfície. Essas informações são processadas por um software, que cria uma representação digital em 3D.',
-        img: 'img/scanner-3d.png',
-        alt: 'Scanner 3D',
-        tutorial: '#'
-      },
-      'prensa-termica': {
-        tag: 'PRENSA',
-        title: 'TÉRMICA',
-        desc: 'Prensa térmica é uma máquina utilizada para personalizar produtos por meio de calor e pressão, transferindo imagens, desenhos e estampas para diferentes superfícies, como camisetas, bonés e outros objetos. É muito utilizada nos processos de transfer e sublimação, garantindo a fixação das estampas e permitindo a criação de produtos personalizados.',
-        img: 'img/prensa-termica.png',
-        alt: 'Prensa Térmica',
-        tutorial: '#'
-      },
-      'plotter-impressao': {
-        tag: 'PLOTTER',
-        title: 'DE IMPRESSÃO',
-        desc: 'O plotter de impressão é uma máquina utilizada para imprimir imagens, desenhos e textos em grandes formatos, com alta qualidade e precisão. É muito utilizado na produção de banners, cartazes, adesivos, fachadas, faixas e materiais publicitários. Permite realizar impressões em diferentes tipos de materiais.',
-        img: 'img/plotter-impressao.png',
-        alt: 'Plotter de Impressão',
-        tutorial: '#'
-      },
-      'plotter-recorte': {
-        tag: 'PLOTTER',
-        title: 'DE RECORTE',
-        desc: 'O plotter de recorte é uma máquina utilizada para cortar desenhos, letras, logotipos e formas em materiais como vinil adesivo, papel e películas especiais. Funciona por meio de uma lâmina controlada digitalmente, que segue os contornos de um desenho criado em um software. É muito utilizado na produção de adesivos, etiquetas, personalização de veículos, vitrines, camisetas e materiais de comunicação visual.',
-        img: 'img/plotter-recorte.png',
-        alt: 'Plotter de Recorte',
-        tutorial: '#'
-      },
-      'lixadeira-serra': {
-        tag: 'LIXADEIRA',
-        title: 'E SERRA TICO-TICO',
-        desc: 'A lixadeira e a serra tico-tico são ferramentas elétricas muito utilizadas na marcenaria. A lixadeira serve para lixar, alisar e dar acabamento às superfícies de madeira, enquanto a serra tico-tico é utilizada para realizar cortes retos e curvos em diferentes materiais. Juntas, facilitam a fabricação, a montagem e o acabamento de móveis e peças de madeira.',
-        img: 'img/lixadeira-serra-ticotico.png',
-        alt: 'Lixadeira e Serra Tico-Tico',
-        tutorial: '#'
-      },
-      'prototipadora-circuito': {
-        tag: 'PROTOTIPADORA',
-        title: 'DE CIRCUITO',
-        desc: 'A prototipadora de circuitos impressos (PCI) permite fresar, furar e recortar placas de cobre com precisão diretamente a partir de arquivos digitais, agilizando a criação de placas eletrônicas funcionais sem a necessidade de processos químicos complexos.',
-        img: 'img/prototipadora-circuito.png',
-        alt: 'Prototipadora de circuito',
-        tutorial: '#'
-      },
-      'bancada-eletronica': {
-        tag: 'BANCADA',
-        title: 'DE SISTEMAS ELETRÔNICOS',
-        desc: 'A bancada de sistemas eletrônicos é um espaço destinado à montagem, análise, manutenção e teste de circuitos eletrônicos. Equipada com instrumentos de medição, fontes de alimentação e ferramentas de soldagem, permite identificar falhas, reparar componentes e desenvolver protótipos, proporcionando aprendizado prático e experimentação na área de eletrônica.',
-        img: 'img/bancada-sistemas-eletronico.png',
-        alt: 'Bancada de Sistemas Eletrônicos',
-        tutorial: '#'
-      },
-      'ferramentas': {
-        tag: 'FERRAMENTAS',
-        title: 'MANUAIS E DE BANCADA',
-        desc: 'Ferramentas básicas são destinadas à montagem, desmontagem, manutenção e ajuste de peças e equipamentos. O LabIFMaker conta com ferramentas manuais, como alicates, chaves de fenda, martelos e chaves de boca, auxiliando na execução de projetos e reparos de forma prática, segura e eficiente.',
-        img: 'img/ferramentas.png',
-        alt: 'Ferramentas',
-        tutorial: '#'
-      },
-      'robotica-arduino': {
-        tag: 'KITS',
-        title: 'DE ROBÓTICA E ARDUÍNO',
-        desc: 'Os 10 kits de robótica e 5 kits de Arduino do LabIFMaker são destinados ao desenvolvimento de projetos tecnológicos e à aprendizagem prática de programação, eletrônica e automação. Permitem criar robôs, controlar sensores e motores, desenvolver sistemas inteligentes e testar protótipos, estimulando a criatividade, o raciocínio lógico e a resolução de problemas.',
-        img: 'img/robotica-arduino.png',
-        alt: 'Kits de Robótica e Arduino',
-        tutorial: '#'
-      }
-    };
-
-    // 1. Carrossel sem travamento e com loop contínuo nas setas
+    // 1. Carrossel com loop contínuo (passa de 1 em 1 no mobile/tablet e 2 em 2 no desktop)
     const track = document.getElementById('resourcesTrack');
     const prevBtn = document.getElementById('carouselPrevBtn');
     const nextBtn = document.getElementById('carouselNextBtn');
@@ -350,9 +254,7 @@
         const card = track.querySelector('.resource-card');
         if (!card) return 280;
 
-        // Pega o gap atual definido no CSS (16px no mobile, 20px no tablet, 24px no desktop)
         const gap = parseFloat(getComputedStyle(track).gap) || 24;
-        // No celular e tablet (<= 860px) passa de 1 em 1; no desktop passa de 2 em 2
         const cardsPerStep = window.innerWidth <= 860 ? 1 : 2;
 
         return (card.offsetWidth + gap) * cardsPerStep;
@@ -376,46 +278,120 @@
       });
     }
 
-    // 2. Atualização dinâmica ao clicar em "VER MAIS"
-    const detailSection = document.getElementById('detalhe-equipamento');
-    const detailContainer = document.getElementById('machineDetailContainer');
-    const detailTag = document.getElementById('detailTag');
-    const detailTitle = document.getElementById('detailTitle');
-    const detailDesc = document.getElementById('detailDesc');
-    const detailImg = document.getElementById('detailImg');
-    const detailTutorialBtn = document.getElementById('detailTutorialBtn');
-    const cards = document.querySelectorAll('.resource-card');
-    const verMaisButtons = document.querySelectorAll('.btn-resource');
+    // 2. Dados textuais e visuais dos 12 equipamentos com os nomes exatos dos arquivos
+    const equipmentsData = {
+      "corte-laser": {
+        titleHtml: '<span class="highlight-green">MÁQUINA</span><br>DE CORTE<br>A LASER',
+        desc: 'A máquina de corte a laser permite realizar cortes e gravações de alta precisão em diversos materiais, como MDF, acrílico, papelão e couro. Muito utilizada na prototipagem rápida, fabricação digital e desenvolvimento de projetos educacionais e criativos, oferece excelente acabamento e repetibilidade.',
+        img: 'img/cortealaser.png',
+        alt: 'Máquina de Corte à Laser'
+      },
+      "ender-6": {
+        titleHtml: '<span class="highlight-green">MÁQUINA</span><br>CREALITY<br>ENDER-6',
+        desc: 'A impressora 3D Creality Ender-6 conta com estrutura fechada e cinemática CoreXY, proporcionando maior velocidade, estabilidade térmica e precisão dimensional na impressão de peças complexas em filamentos como PLA, ABS e PETG.',
+        img: 'img/impressora-ender6.png',
+        alt: 'Máquina Creality Ender-6'
+      },
+      "ender-3-pro": {
+        titleHtml: '<span class="highlight-green">MÁQUINA</span><br>CREALITY<br>ENDER 3 PRO',
+        desc: 'A Creality Ender 3 Pro é uma impressora 3D versátil e confiável, ideal para prototipagem rápida, peças funcionais e projetos acadêmicos, com mesa magnética flexível que facilita a remoção das peças impressas.',
+        img: 'img/impressora-ender3.png',
+        alt: 'Máquina Creality Ender 3 Pro'
+      },
+      "scanner-3d": {
+        titleHtml: '<span class="highlight-green">SCANNER</span><br>3D DE ALTA<br>PRECISÃO',
+        desc: 'O Scanner 3D captura geometrias e texturas de objetos físicos com alta fidelidade, transformando peças reais em malhas digitais prontas para engenharia reversa, inspeção e impressão 3D.',
+        img: 'img/scanner-3d.png',
+        alt: 'Scanner 3D'
+      },
+      "prensa-termica": {
+        titleHtml: '<span class="highlight-green">PRENSA</span><br>TÉRMICA<br>MULTIFUNCIONAL',
+        desc: 'A prensa térmica realiza transferências e sublimação com controle preciso de tempo e temperatura, permitindo personalização em tecidos, cerâmicas, polímeros e brindes diversos.',
+        img: 'img/prensa-termica.png',
+        alt: 'Prensa Térmica'
+      },
+      "plotter-impressao": {
+        titleHtml: '<span class="highlight-green">PLOTTER</span><br>DE IMPRESSÃO<br>GRANDE FORMATO',
+        desc: 'A plotter de impressão produz pôsteres, plantas técnicas, banners e projetos gráficos em grandes formatos com alta definição de cores e nitidez.',
+        img: 'img/plotter-impressao.png',
+        alt: 'Plotter de Impressão'
+      },
+      "plotter-recorte": {
+        titleHtml: '<span class="highlight-green">PLOTTER</span><br>DE RECORTE<br>ELETRÔNICA',
+        desc: 'A plotter de recorte realiza cortes precisos em vinil adesivo, papéis especiais, termotransferíveis e moldes para sinalização, embalagens e protótipos visuais.',
+        img: 'img/plotter-recorte.png',
+        alt: 'Plotter de Recorte'
+      },
+      "lixadeira-serra": {
+        titleHtml: '<span class="highlight-green">LIXADEIRA</span><br>E SERRA<br>TICO-TICO',
+        desc: 'Conjunto de ferramentas elétricas de marcenaria para cortes curvos ou retos em madeira e plásticos, além de lixamento e acabamento fino de estruturas físicas.',
+        img: 'img/lixadeira-serra-ticotico.png',
+        alt: 'Lixadeira e Serra Tico-Tico'
+      },
+      "prototipadora-circuito": {
+        titleHtml: '<span class="highlight-green">PROTOTIPADORA</span><br>DE CIRCUITO<br>IMPRESSO',
+        desc: 'A fresadora prototipadora de circuitos permite fabricar placas de circuito impresso (PCBs) diretamente no laboratório, acelerando o desenvolvimento e teste de sistemas eletrônicos.',
+        img: 'img/prototipadora-circuito.png',
+        alt: 'Prototipadora de Circuito'
+      },
+      "bancada-eletrica": {
+        titleHtml: '<span class="highlight-green">BANCADAS</span><br>DE SISTEMAS<br>ELÉTRICOS',
+        desc: 'Bancadas equipadas com fontes de alimentação, osciloscópios, geradores de sinais e multímetros para montagem, análise e validação de circuitos elétricos e eletrônicos.',
+        img: 'img/bancada-sistemas-eletronico.png',
+        alt: 'Bancadas de Sistemas Elétricos'
+      },
+      "ferramentas": {
+        titleHtml: '<span class="highlight-green">FERRAMENTAS</span><br>MANUAIS E<br>ELÉTRICAS',
+        desc: 'Acervo completo de ferramentas manuais, parafusadeiras, estações de solda e instrumentos de medição para montagem mecânica, manutenção e ajustes de protótipos.',
+        img: 'img/ferramentas.png',
+        alt: 'Ferramentas'
+      },
+      "kits-robotica": {
+        titleHtml: '<span class="highlight-green">KITS DE</span><br>ROBÓTICA E<br>ARDUINO',
+        desc: 'Placas microcontroladoras Arduino, ESP32, sensores, atuadores e módulos de comunicação para criação de projetos de automação, Internet das Coisas (IoT) e robótica educacional.',
+        img: 'img/robotica-arduino.png',
+        alt: 'Kits de Robótica e Arduino'
+      }
+    };
 
-    verMaisButtons.forEach((btn) => {
+    // 3. Atualiza o painel abaixo e o link do botão VER TUTORIAL diretamente do card clicado
+    const detailSection = document.getElementById('machineDetailSection');
+    const detailGrid = document.getElementById('machineDetailGrid');
+    const machineTitle = document.getElementById('machineTitle');
+    const machineDesc = document.getElementById('machineDesc');
+    const machineImg = document.getElementById('machineImg');
+    const machineTutorialBtn = document.querySelector('#machineDetailSection .btn-outline');
+    const resourceCards = document.querySelectorAll('.resource-card');
+
+    resourceCards.forEach((card) => {
+      const btn = card.querySelector('.btn-resource');
       btn.addEventListener('click', () => {
-        const key = btn.getAttribute('data-equip');
-        const item = equipamentosData[key];
-        if (!item) return;
+        const key = card.getAttribute('data-equip');
+        const tutorialLink = card.getAttribute('data-tutorial');
+        const data = equipmentsData[key];
 
-        // Destaca o card selecionado no carrossel
-        cards.forEach((c) => c.classList.remove('active-card'));
-        const activeCard = document.querySelector(`.resource-card[data-equip="${key}"]`);
-        if (activeCard) activeCard.classList.add('active-card');
+        resourceCards.forEach((c) => c.classList.remove('active-card'));
+        card.classList.add('active-card');
 
-        // Animação suave de troca
-        detailContainer.classList.add('fade-updating');
-        setTimeout(() => {
-          detailTag.textContent = item.tag;
-          detailTitle.textContent = item.title;
-          detailDesc.textContent = item.desc;
-          detailImg.src = item.img;
-          detailImg.alt = item.alt;
-          detailTutorialBtn.href = item.tutorial;
-          detailContainer.classList.remove('fade-updating');
-        }, 160);
+        if (machineTutorialBtn && tutorialLink) {
+          machineTutorialBtn.setAttribute('href', tutorialLink);
+        }
 
-        // Rola suavemente até a área de detalhes
+        if (data) {
+          detailGrid.classList.add('fade-updating');
+          setTimeout(() => {
+            machineTitle.innerHTML = data.titleHtml;
+            machineDesc.textContent = data.desc;
+            machineImg.src = data.img;
+            machineImg.alt = data.alt;
+            detailGrid.classList.remove('fade-updating');
+          }, 160);
+        }
+
         detailSection.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       });
     });
   </script>
 
 </body>
-
 </html>

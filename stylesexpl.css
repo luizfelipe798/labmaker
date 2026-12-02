@@ -8,24 +8,30 @@
   padding-bottom: 44px;
 }
 
-/* Banner Hero com Busto */
+/* =========================================
+   1. BANNER HERO COM BUSTO INCLINADO E TEXTURA
+   ========================================= */
 .explore-hero-banner {
   position: relative;
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: 1.05fr 0.95fr;
   align-items: center;
   border-radius: 28px;
   overflow: visible;
-  margin-top: 12px;
-  padding: 56px 56px;
-  background: radial-gradient(circle at 75% 40%, #0b5d3b 0%, #063b26 55%, #04281a 100%);
+  margin-top: 28px;
+  padding: 68px 64px;
+  background-color: #063b26;
+  background-image: url("img/fundo-verde-especifico.png");
+  background-size: 118% 126%;
+  background-position: center;
+  background-repeat: no-repeat;
   color: var(--text-light);
-  min-height: 490px;
+  min-height: 550px;
 }
 
 .explore-hero-text {
   position: relative;
-  z-index: 2;
+  z-index: 3;
 }
 
 .explore-hero-text h1 {
@@ -44,22 +50,28 @@
 .explore-hero-visual {
   position: relative;
   z-index: 2;
+  height: 100%;
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
   align-items: center;
-  margin-top: -32px;
-  margin-bottom: -32px;
+  pointer-events: none;
 }
 
 .explore-hero-visual img {
-  width: 100%;
-  max-width: 430px;
+  position: absolute;
+  right: -12px;
+  top: 49%;
+  width: 122%;
+  max-width: 590px; /* Aumenta a proporção para ultrapassar levemente o topo sem encostar no menu */
   height: auto;
   object-fit: contain;
-  filter: drop-shadow(0 16px 28px rgba(0, 0, 0, 0.35));
+  transform: translateY(-50%) rotate(-10deg);
+  filter: drop-shadow(0 18px 32px rgba(0, 0, 0, 0.4));
 }
 
-/* Projetos em Desenvolvimento (Centralizado) */
+/* =========================================
+   2. PROJETOS EM DESENVOLVIMENTO (Centralizado)
+   ========================================= */
 .projects-section {
   background-color: var(--bg-dark);
   color: var(--text-light);
@@ -148,7 +160,21 @@
   color: var(--text-light);
 }
 
-/* Responsividade Explore */
+/* =========================================
+   RESPONSIVIDADE EXPLORE
+   ========================================= */
+@media (max-width: 1024px) {
+  .explore-hero-banner {
+    min-height: 440px;
+    padding: 48px 40px;
+  }
+
+  .explore-hero-visual img {
+    right: -6px;
+    max-width: 430px;
+  }
+}
+
 @media (max-width: 860px) {
   .explore-header-wrapper {
     padding-bottom: 28px;
@@ -160,6 +186,7 @@
     min-height: auto;
     border-radius: 22px;
     overflow: hidden;
+    background-size: 120% 120%;
   }
 
   .explore-hero-text h1 {

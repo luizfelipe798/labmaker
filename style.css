@@ -49,7 +49,7 @@ button:focus-visible {
 
 .container {
   width: 100%;
-  max-width: 1160px;
+  max-width: 1280px;
   margin: 0 auto;
   padding: 0 32px;
 }
@@ -65,17 +65,17 @@ button:focus-visible {
 
 .navbar {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
-  padding-top: 24px;
-  padding-bottom: 12px;
-  gap: 24px;
+  padding-top: 26px;
+  padding-bottom: 14px;
+  gap: 68px;
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 52px;
+  gap: 64px;
   list-style: none;
 }
 
@@ -84,7 +84,7 @@ button:focus-visible {
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
   color: var(--text-dark);
-  font-size: 12.5px;
+  font-size: 13.5px;
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.03em;
@@ -107,12 +107,12 @@ button:focus-visible {
   justify-content: center;
   text-decoration: none;
   flex-shrink: 0;
-  height: 54px;
+  height: 62px;
   overflow: visible;
 }
 
 .logo-header-img-png {
-  height: 145px;
+  height: 175px;
   width: auto;
   max-width: none;
   object-fit: contain;
@@ -121,31 +121,12 @@ button:focus-visible {
 .btn-primary {
   background-color: var(--bg-dark);
   color: var(--text-light) !important;
-  padding: 9px 20px;
+  padding: 11px 24px;
   font-weight: 600 !important;
-  font-size: 11.5px !important;
+  font-size: 12.5px !important;
   text-decoration: none !important;
   border: 1.5px solid var(--bg-dark);
   transition: all 0.25s ease;
-}
-
-.btn-primary:hover {
-  background-color: transparent;
-  color: var(--text-dark) !important;
-  opacity: 1 !important;
-}
-
-.nav-links a.btn-primary.active {
-  background-color: var(--brand-green);
-  border-color: var(--brand-green);
-  color: var(--text-light) !important;
-  text-decoration: none !important;
-}
-
-.nav-links a.btn-primary.active:hover {
-  background-color: #3a752f;
-  border-color: #3a752f;
-  color: var(--text-light) !important;
 }
 
 /* =========================================
