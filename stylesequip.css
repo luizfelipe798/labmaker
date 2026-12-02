@@ -1,16 +1,8 @@
-/* =========================================
-   ESTILOS EXCLUSIVOS: EQUIPAMENTOS (equipamentos.html)
-   Depende das variáveis e classes base de style.css
-   ========================================= */
-
 .equip-header-wrapper {
   background-color: #efefef;
   padding-bottom: 44px;
 }
 
-/* =========================================
-   1. BANNER VERDE COM TEXTURA & VR EM DESTAQUE
-   ========================================= */
 .equip-hero-banner {
   position: relative;
   display: grid;
@@ -85,17 +77,14 @@
 
 .equip-hero-visual img {
   position: absolute;
-  bottom: -56px; /* Mantém a base perfeitamente alinhada com o fundo do banner */
+  bottom: -56px;
   right: -18px;
   width: 124%;
-  max-width: 630px; /* Aumenta a altura para o topo do VR ultrapassar suavemente a borda superior */
+  max-width: 630px;
   height: auto;
   object-fit: contain;
 }
 
-/* =========================================
-   2. CARROSSEL: EXPLORE NOSSOS RECURSOS
-   ========================================= */
 .resources-section {
   background-color: var(--bg-dark);
   color: var(--text-light);
@@ -235,9 +224,6 @@
   right: -18px;
 }
 
-/* =========================================
-   3. PAINEL DINÂMICO DO EQUIPAMENTO SELECIONADO
-   ========================================= */
 .machine-detail-section {
   position: relative;
   background-color: var(--bg-dark);
@@ -311,9 +297,6 @@
   object-fit: contain;
 }
 
-/* =========================================
-   RESPONSIVIDADE EQUIPAMENTOS
-   ========================================= */
 @media (max-width: 1024px) {
   .equip-hero-banner {
     min-height: 440px;
