@@ -1,16 +1,8 @@
-/* =========================================
-   ESTILOS EXCLUSIVOS: EXPLORE (explore.html)
-   Depende das variáveis e classes base de style.css
-   ========================================= */
-
 .explore-header-wrapper {
   background-color: #efefef;
   padding-bottom: 44px;
 }
 
-/* =========================================
-   1. BANNER HERO COM BUSTO INCLINADO E TEXTURA
-   ========================================= */
 .explore-hero-banner {
   position: relative;
   display: grid;
@@ -62,16 +54,13 @@
   right: -12px;
   top: 49%;
   width: 122%;
-  max-width: 590px; /* Aumenta a proporção para ultrapassar levemente o topo sem encostar no menu */
+  max-width: 590px;
   height: auto;
   object-fit: contain;
   transform: translateY(-50%) rotate(-10deg);
   filter: drop-shadow(0 18px 32px rgba(0, 0, 0, 0.4));
 }
 
-/* =========================================
-   2. PROJETOS EM DESENVOLVIMENTO (Centralizado)
-   ========================================= */
 .projects-section {
   background-color: var(--bg-dark);
   color: var(--text-light);
@@ -160,9 +149,6 @@
   color: var(--text-light);
 }
 
-/* =========================================
-   RESPONSIVIDADE EXPLORE
-   ========================================= */
 @media (max-width: 1024px) {
   .explore-hero-banner {
     min-height: 440px;
