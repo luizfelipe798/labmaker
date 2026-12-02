@@ -1,14 +1,8 @@
-/* =========================================
-   ESTILOS EXCLUSIVOS: AGENDAMENTO (agendamento.html)
-   Depende das variáveis e classes base de style.css
-   ========================================= */
-
 .agen-header-wrapper {
   background-color: #efefef;
   padding-bottom: 44px;
 }
 
-/* Destaque do botão ativo no cabeçalho quando estiver na página de Agendamento */
 .agendamento-page .nav-links a.btn-primary.active {
   font-weight: 800 !important;
   text-decoration: underline !important;
@@ -16,9 +10,6 @@
   text-decoration-thickness: 2px;
 }
 
-/* =========================================
-   1. BANNER HERO AGENDAMENTO (Idêntico ao modelo com planta saindo no topo)
-   ========================================= */
 .agen-hero-banner {
   position: relative;
   display: grid;
@@ -109,9 +100,6 @@
   object-fit: contain;
 }
 
-/* =========================================
-   2. PASSO A PASSO DO PORTAL (01 a 07)
-   ========================================= */
 .step-section {
   padding: 84px 0;
   color: var(--text-light);
@@ -201,9 +189,6 @@
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
 }
 
-/* =========================================
-   3. RESPONSIVIDADE AGENDAMENTO
-   ========================================= */
 @media (max-width: 1080px) {
   .agen-hero-banner {
     padding: 52px 44px;
